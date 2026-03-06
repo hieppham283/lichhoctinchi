@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <RelativeLayout
+        android:id="@+id/date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp">
+
+        <TextView
+            android:id="@+id/lb1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:text="Môn tiếp"
+            android:textAlignment="center"
+            android:textColor="#e6da383e"
+            android:textSize="8sp" />
+
+        <TextView
+            android:id="@+id/textViewTimeNotify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/lb1"
+            android:gravity="center"
+            android:lineSpacingExtra="0dp"
+            android:text="10:30"
+            android:textAlignment="center"
+            android:textColor="#e6da383e"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/textViewDateNotify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textViewTimeNotify"
+            android:layout_centerHorizontal="true"
+            android:text="15/3"
+            android:textAlignment="center"
+            android:textColor="#e6da383e"
+            android:textSize="14sp" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/textViewClassNameNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_toRightOf="@+id/date"
+        android:singleLine="true"
+        android:text="Triết học Mác - Lê-nin"
+        android:textColor="@android:color/black"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewRoomNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textViewClassNameNotify"
+        android:layout_marginLeft="10dp"
+        android:layout_toRightOf="@+id/date"
+        android:singleLine="true"
+        android:text="305A5"
+        android:textColor="#00b15c"
+        android:textSize="14sp" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuItemAddSubject"
+        android:title="Thêm lịch học thủ công" />
+    <item
+        android:id="@+id/menuItemImportSubject"
+        android:title="Thêm lịch học tự động" />
+    <item
+        android:id="@+id/menuItemSetting"
+        android:title="Cài đặt" />
+</menu>

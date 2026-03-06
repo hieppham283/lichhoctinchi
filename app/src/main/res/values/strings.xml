@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lịch Học Tín Chỉ</string>
+    <string name="delete_all_subject">Bạn có chắc muốn xoá toàn bộ lịch học không?</string>
+    <string name="delete_subject">Bạn có chắc muốn xoá môn đã chọn không?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="notification">Thông báo</string>
+    <string name="save">Lưu</string>
+    <string name="error_add_subject">Lỗi khi thêm môn học:</string>
+    <string name="validation_class_name">Chưa nhập tên lớp học phần</string>
+    <string name="add_subject">Để thêm môn thủ công, ta chọn mục thêm lịch học thủ công tại menu góc trên bên phải. Nhập đầy đủ thông tin cho môn học, như tên môn, ngày bắt đầu, ngày kết thúc sau đó bấm thêm.</string>
+    <string name="import_subject">Để thêm môn học tự động, ta chọn mục thêm lịch học tự động tại menu góc trên bên phải. Đăng nhập tài khoản của bạn và tìm đến trang web hiển thị lịch học đã đăng ký, sau đó bấm nhập dữ liệu tự động.</string>
+    <string name="edit_subject">Bấm giữ vào môn học để sửa hoặc xoá môn học.</string>
+    <string name="turn_on_notify">Vào cài đặt và bấm vào checkbox Bật tắt thanh thông báo để hiển thị thông báo môn học tiếp theo nếu có.</string>
+</resources>

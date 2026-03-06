@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.LichHocTinChi" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#FF00B15C</item>
+        <item name="colorPrimaryVariant">#FF00B15C</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">#FF47A900</item>
+        <item name="colorSecondaryVariant">#FF47A800</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="android:colorBackground">#FFFFFFFF</item>
+        <item name="colorOnBackground">#FF000000</item>
+
+        <item name="colorSurface">#FFFFFFFF</item>
+        <item name="colorOnSurface">#FF000000</item>
+
+        <item name="colorError">#FFB00020</item>
+        <item name="colorOnError">#FFFFFFFF</item>
+
+        <item name="isLightTheme">true</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
